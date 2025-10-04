@@ -1,0 +1,6 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{ --focus: #1b73e8; }
+html[dir="rtl"] input { direction: ltr; }
